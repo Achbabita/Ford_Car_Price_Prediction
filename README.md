@@ -77,5 +77,3 @@ The dataset contains information about Ford vehicles, including features such as
 
 > Note: The notebook currently reads the dataset using a Colab-style path (`/content/ford.csv`). If you are running it locally, update the path to the local CSV file location.
 
-
-# Ford_Car_Price_Prediction
